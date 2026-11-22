@@ -6,11 +6,16 @@
       "Small"
     ],
     "Stats": {
-      "Version": 0.95,
-      "NextFormID": 2064
+      "Version": 0.95
     },
     "Author": "Thumblesteen",
     "Description": "Are you tired of the same old boring ferals with the slight difference in hues who look more like purses than monsters? So am I! So I made this. Now ghouls have exposed bones, skin mold, cuts, dents, tears and missing parts. All for your entertainment. High res too, 2k textures. \r\n\r\n",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ],
     "INTV": "0x01000000"
   }
 }
