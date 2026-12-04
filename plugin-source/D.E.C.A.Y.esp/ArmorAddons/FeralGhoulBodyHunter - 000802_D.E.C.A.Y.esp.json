@@ -20,8 +20,7 @@
   "WorldModel": {
     "Male": {
       "File": "Actors\\FeralGhoul\\CharacterAssets\\FeralGhoulBaseWithered.nif",
-      "Data": "0x0400000000000000000000000000000000000000",
-      "MaterialSwap": "000800:D.E.C.A.Y.esp"
+      "Data": "0x0400000000000000000000000000000000000000"
     }
   },
   "FootstepSound": "098180:Fallout4.esm",
